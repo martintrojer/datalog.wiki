@@ -124,6 +124,6 @@ You run a work plan like this:
 Where wp is the result of (build-work-plan ...) and db is a database. The last argument is a map of bindings. It provides the specific values for any ??X forms in your query. Given the rules and query defined above, it should return a sequence of tuples of all the people that "Albert" works for.
 
 ## Examples
-A completed example is provided at src/datalog/example.clj
+A completed example is provided at [example.clj](https://github.com/martintrojer/datalog/blob/master/src/datalog/example.clj)
 
 (Author: Jeffrey Straszheim)
